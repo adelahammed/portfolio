@@ -13,24 +13,20 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
           {/* Brand & Mission */}
           <div className="md:col-span-2 space-y-3">
-            <Link
-              to="/"
-              className="text-xl font-extrabold text-white flex items-center gap-2 group"
-            >
-              <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#008efb] to-[#b16cea] flex items-center justify-center text-white font-mono text-sm shadow-xs group-hover:scale-105 transition-transform">
-                A
-              </span>
-              <span>
-                Adel<span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008efb] to-[#b16cea]">Web</span>
-              </span>
+            <Link to="/" className="inline-flex items-center group">
+              <img
+                src="/adelweb-logo-dark-bg.png"
+                alt="AdelWeb - Full-Stack Web Developer"
+                className="h-9 w-auto object-contain group-hover:opacity-90 transition-opacity"
+              />
             </Link>
             <p className="text-sm text-gray-400 max-w-md leading-relaxed">
-              Frontend Developer &amp; Webflow Expert with 4 years of experience delivering pixel-perfect, high-performance web applications and custom websites.
+              Full-Stack Web Developer &amp; Webflow Expert with 4+ years of experience delivering pixel-perfect, high-performance web applications and custom websites.
             </p>
             <div className="pt-1 flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
               <span className="text-xs text-gray-400 font-medium">
-                Upwork Top Rated &amp; Fiverr Level 2 Seller
+                Available for Full-Stack &amp; Webflow Projects
               </span>
             </div>
           </div>
@@ -40,7 +36,7 @@ const Footer = () => {
             <h4 className="text-xs font-bold text-white uppercase tracking-wider">
               Navigation
             </h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="grid grid-cols-2 gap-y-2 gap-x-4 text-sm">
               <li>
                 <a href="/#about" className="hover:text-[#008efb] transition">
                   About Me
@@ -53,18 +49,43 @@ const Footer = () => {
               </li>
               <li>
                 <a href="/#projects" className="hover:text-[#008efb] transition">
-                  Featured Projects
+                  Projects
+                </a>
+              </li>
+              <li>
+                <a href="/#experience" className="hover:text-[#008efb] transition">
+                  Experience
+                </a>
+              </li>
+              <li>
+                <a href="/#reviews" className="hover:text-[#008efb] transition">
+                  Reviews
+                </a>
+              </li>
+              <li>
+                <a href="/#education" className="hover:text-[#008efb] transition">
+                  Education
+                </a>
+              </li>
+              <li>
+                <a href="/#training" className="hover:text-[#008efb] transition">
+                  Training
                 </a>
               </li>
               <li>
                 <a href="/#contact" className="hover:text-[#008efb] transition">
-                  Let's Connect
+                  Contact
                 </a>
               </li>
-              <li>
-                <Link to="/resume" className="text-[#008efb] font-semibold hover:underline">
-                  Resume &rarr;
-                </Link>
+              <li className="col-span-2 pt-1">
+                <a
+                  href="/Adel_Uddin_Ahammed_CV.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#008efb] font-semibold hover:underline"
+                >
+                  Resume (PDF) &rarr;
+                </a>
               </li>
             </ul>
           </div>

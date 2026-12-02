@@ -6,6 +6,10 @@ const navLinks = [
   { name: "About", id: "about" },
   { name: "Skills", id: "skills" },
   { name: "Projects", id: "projects" },
+  { name: "Experience", id: "experience" },
+  { name: "Reviews", id: "reviews" },
+  { name: "Education", id: "education" },
+  { name: "Training", id: "training" },
   { name: "Contact", id: "contact" },
 ];
 
@@ -31,7 +35,7 @@ const Navbar = () => {
       sections.forEach((section) => {
         if (!section) return;
 
-        const top = section.offsetTop - 120;
+        const top = section.offsetTop - 140;
         const height = section.offsetHeight;
 
         if (window.scrollY >= top && window.scrollY < top + height) {
@@ -55,21 +59,17 @@ const Navbar = () => {
       }`}
     >
       <nav className="max-w-7xl mx-auto flex items-center justify-between h-20 px-4 sm:px-6">
-        {/* Logo */}
-        <Link
-          to="/"
-          className="text-2xl font-black tracking-tight text-white group flex items-center gap-2"
-        >
-          <span className="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#008efb] to-[#b16cea] flex items-center justify-center text-white font-mono text-lg shadow-md shadow-[#008efb]/30 group-hover:scale-105 transition-transform">
-            A
-          </span>
-          <span className="tracking-tight">
-            Adel<span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008efb] to-[#b16cea]">Web</span>
-          </span>
+        {/* Main Brand Logo */}
+        <Link to="/" className="flex items-center group shrink-0">
+          <img
+            src="/adelweb-logo-dark-bg.png"
+            alt="AdelWeb - Full-Stack Web Developer"
+            className="h-9 sm:h-10 w-auto object-contain group-hover:opacity-90 transition-opacity"
+          />
         </Link>
 
-        {/* Desktop Navigation Links: About, Skills, Projects, Contact */}
-        <ul className="hidden md:flex items-center gap-8">
+        {/* Desktop Navigation Links */}
+        <ul className="hidden lg:flex items-center gap-6">
           {navLinks.map((link) => {
             const href = isHomePage ? `#${link.id}` : `/#${link.id}`;
             const isLinkActive = isHomePage && active === link.id;
@@ -87,7 +87,7 @@ const Navbar = () => {
                   {link.name}
                   <span
                     className={`absolute left-0 -bottom-1 h-0.5 bg-gradient-to-r from-[#008efb] to-[#b16cea] transition-all duration-300 ${
-                      isLinkActive ? "w-full" : "w-0 group-hover:w-full"
+                      isLinkActive ? "w-full" : "w-0"
                     }`}
                   ></span>
                 </a>
@@ -96,22 +96,24 @@ const Navbar = () => {
           })}
         </ul>
 
-        {/* Desktop Right CTA (Resume Button) */}
-        <div className="hidden md:flex items-center gap-3">
-          <Link
-            to="/resume"
+        {/* Desktop Right CTA (Resume PDF in new tab) */}
+        <div className="hidden lg:flex items-center gap-3">
+          <a
+            href="/Adel_Uddin_Ahammed_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#008efb] to-[#b16cea] hover:opacity-95 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md shadow-[#008efb]/25 hover:shadow-lg hover:shadow-[#008efb]/35 transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer"
           >
             <HiDocumentText className="text-lg" />
             Resume
-          </Link>
+          </a>
         </div>
 
         {/* Mobile Hamburger Button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation menu"
-          className="md:hidden text-2xl text-gray-200 p-2 rounded-lg hover:bg-gray-800/60 transition focus:outline-none"
+          className="lg:hidden text-2xl text-gray-200 p-2 rounded-lg hover:bg-gray-800/60 transition focus:outline-none cursor-pointer"
         >
           {menuOpen ? <HiX /> : <HiMenuAlt3 />}
         </button>
@@ -119,11 +121,11 @@ const Navbar = () => {
 
       {/* Mobile Menu Drawer */}
       <div
-        className={`md:hidden bg-[#0b0f19]/95 backdrop-blur-xl border-b border-gray-800 shadow-2xl overflow-hidden transition-all duration-300 ${
-          menuOpen ? "max-h-96 py-6 px-6" : "max-h-0 py-0 px-6"
+        className={`lg:hidden bg-[#0b0f19]/95 backdrop-blur-xl border-b border-gray-800 shadow-2xl overflow-hidden transition-all duration-300 ${
+          menuOpen ? "max-h-[34rem] py-6 px-6" : "max-h-0 py-0 px-6"
         }`}
       >
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col gap-3">
           {navLinks.map((link) => {
             const href = isHomePage ? `#${link.id}` : `/#${link.id}`;
             const isLinkActive = isHomePage && active === link.id;
@@ -143,16 +145,18 @@ const Navbar = () => {
             );
           })}
 
-          {/* Mobile Resume Button */}
+          {/* Mobile Resume PDF Button */}
           <li className="pt-2 border-t border-gray-800">
-            <Link
-              to="/resume"
+            <a
+              href="/Adel_Uddin_Ahammed_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={closeMenu}
               className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-[#008efb] to-[#b16cea] text-white py-3 rounded-xl font-semibold shadow hover:opacity-90 transition"
             >
               <HiDocumentText className="text-xl" />
-              View Resume
-            </Link>
+              View Resume (PDF)
+            </a>
           </li>
         </ul>
       </div>

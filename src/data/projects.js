@@ -1,44 +1,20 @@
 import fitlogImg from "../assets/projects/fitlog.png";
 import bazardorImg from "../assets/projects/bazardor.png";
+import wedplanImg from "../assets/projects/Wedplan.png";
 import alluviumImg from "../assets/projects/alluvium.png";
 import firstthoughtImg from "../assets/projects/firstthought.png";
 import greenermeImg from "../assets/projects/greenerme.png";
-import makhunduImg from "../assets/projects/makhundu.png";
+import sprkImg from "../assets/projects/SPRK – We SPRK Conversions.png";
+import ezblocksImg from "../assets/projects/EZblocks - Build Today, Change Tomorrow.png";
 
 export const projectTabs = [
-  { id: "react", label: "React Projects" },
   { id: "webflow", label: "Webflow Projects" },
+  { id: "react", label: "React Projects" },
   { id: "wordpress", label: "WordPress Projects" },
 ];
 
 export const projectsData = [
-  // 1. React Projects (Includes GitHub links)
-  {
-    id: "react-1",
-    tab: "react",
-    title: "FitLog - Workout Library",
-    category: "React / Next.js",
-    image: fitlogImg,
-    description:
-      "A modern workout library with 12 exercises across all major muscle groups. It has detail pages, ratings, a “My Plan” list and saved workouts, in a responsive layout.",
-    technologies: ["Next.js", "React.js", "Tailwind CSS", "Vercel"],
-    live: "https://a6-fitlog.vercel.app/",
-    github: "https://github.com/adelahammed/a6-fitlog",
-  },
-  {
-    id: "react-2",
-    tab: "react",
-    title: "বাজার দর - Market Price Tracker",
-    category: "React / Next.js",
-    image: bazardorImg,
-    description:
-      "A Bangla price tracker for everyday essentials. It shows daily price changes with up/down indicators, 33 products, product detail pages and sign in/sign up.",
-    technologies: ["Next.js", "React.js", "Tailwind CSS", "Vercel"],
-    live: "https://a7-bazardor-pi.vercel.app/",
-    github: "https://github.com/adelahammed/a7-bazardor",
-  },
-
-  // 2. Webflow Projects (No GitHub link)
+  // 1. Webflow Projects (First tab)
   {
     id: "webflow-1",
     tab: "webflow",
@@ -76,17 +52,67 @@ export const projectsData = [
     github: null,
   },
 
-  // 3. WordPress Projects (No GitHub link)
+  // 2. React Projects (Second tab)
+  {
+    id: "react-1",
+    tab: "react",
+    title: "Wedplan - Luxury Wedding Planning",
+    category: "React / Next.js",
+    image: wedplanImg,
+    description:
+      "An exclusively curated luxury wedding planning web platform featuring prestigious venues, photographers, bespoke florists, master caterers, service browsing, and user authentication.",
+    technologies: ["React.js", "Tailwind CSS", "Responsive UI", "Vercel"],
+    live: "https://wedplan-client-omega-nine.vercel.app/",
+    github: null,
+  },
+  {
+    id: "react-2",
+    tab: "react",
+    title: "FitLog - Workout Library",
+    category: "React / Next.js",
+    image: fitlogImg,
+    description:
+      "A modern workout library with 12 exercises across all major muscle groups. It has detail pages, ratings, a “My Plan” list and saved workouts, in a responsive layout.",
+    technologies: ["Next.js", "React.js", "Tailwind CSS", "Vercel"],
+    live: "https://a6-fitlog.vercel.app/",
+    github: "https://github.com/adelahammed/a6-fitlog",
+  },
+  {
+    id: "react-3",
+    tab: "react",
+    title: "বাজার দর - Market Price Tracker",
+    category: "React / Next.js",
+    image: bazardorImg,
+    description:
+      "A Bangla price tracker for everyday essentials. It shows daily price changes with up/down indicators, 33 products, product detail pages and sign in/sign up.",
+    technologies: ["Next.js", "React.js", "Tailwind CSS", "Vercel"],
+    live: "https://a7-bazardor-pi.vercel.app/",
+    github: "https://github.com/adelahammed/a7-bazardor",
+  },
+
+  // 3. WordPress Projects (Third tab)
   {
     id: "wp-1",
     tab: "wordpress",
-    title: "Makhundu Atchar - Bulk Atchar Supplier",
-    category: "WordPress & Elementor",
-    image: makhunduImg,
+    title: "SPRK – We Spark Conversions",
+    category: "WordPress Agency",
+    image: sprkImg,
     description:
-      "A B2B site for a South African family-owned atchar producer. It has product categories, a price list, an order-by-email flow and a community mission story.",
-    technologies: ["WordPress", "Elementor"],
-    live: "https://www.makhunduatchar.co.za/ ",
+      "A bold, conversion-focused digital & creative agency website for SPRK showcasing brand strategy, UX/UI design, performance media, and interactive service showcases.",
+    technologies: ["WordPress", "Custom Layout", "Animations", "Responsive Design"],
+    live: "https://wearesprk.com/",
+    github: null,
+  },
+  {
+    id: "wp-2",
+    tab: "wordpress",
+    title: "EZblocks - Build Today, Change Tomorrow",
+    category: "WordPress Website",
+    image: ezblocksImg,
+    description:
+      "A Canadian business website for reusable, modular interlocking wooden building blocks used for patios, events, and pop-ups, featuring interactive 3D exploration and quote requests.",
+    technologies: ["WordPress", "Interactive 3D", "Quote Forms", "Responsive Design"],
+    live: "https://www.ezblocks.ca/",
     github: null,
   },
 ];

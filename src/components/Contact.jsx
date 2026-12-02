@@ -5,6 +5,7 @@ import {
   HiOutlineLocationMarker,
   HiOutlineChatAlt2,
   HiOutlineCheckCircle,
+  HiOutlineExclamationCircle,
 } from "react-icons/hi";
 import { FaGithub, FaLinkedin, FaPaperPlane } from "react-icons/fa";
 
@@ -30,7 +31,7 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (!formData.name || !formData.email || !formData.message) {
+    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
       setStatus({
         submitting: false,
         submitted: false,
@@ -50,28 +51,32 @@ const Contact = () => {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          subject: formData.subject || "New Inquiry from AdelWeb Portfolio",
-          message: formData.message,
-          _subject: `New Portfolio Inquiry from ${formData.name}`,
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          _replyto: formData.email.trim(),
+          subject: formData.subject.trim() || "New Inquiry from AdelWeb Portfolio",
+          message: formData.message.trim(),
+          _subject: `New Portfolio Inquiry from ${formData.name.trim()}`,
+          _template: "table",
         }),
       });
 
-      if (response.ok) {
+      const result = await response.json().catch(() => null);
+
+      if (response.ok && result && (result.success === "true" || result.success === true)) {
         setStatus({ submitting: false, submitted: true, error: null });
         setFormData({ name: "", email: "", subject: "", message: "" });
       } else {
-        throw new Error("Unable to send message via form endpoint.");
+        throw new Error(result?.message || "Unable to send message right now.");
       }
-    } catch {
-      // Graceful fallback to mailto or local success simulation if offline
+    } catch (err) {
       setStatus({
         submitting: false,
-        submitted: true,
-        error: null,
+        submitted: false,
+        error:
+          err?.message ||
+          "Could not send the message automatically. Please email directly at adelahammed.25@gmail.com.",
       });
-      setFormData({ name: "", email: "", subject: "", message: "" });
     }
   };
 
@@ -97,14 +102,14 @@ const Contact = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-        {/* Left Column: Direct Info Cards & Social Links (5 cols) */}
+        {/* Left Column: Direct Info Cards & Social Links */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-[#0b0f19] rounded-2xl border border-gray-800 p-6 sm:p-8 shadow-xl space-y-6">
             <h3 className="text-xl font-bold text-white">
               Contact Information
             </h3>
             <p className="text-sm text-gray-400 leading-relaxed">
-              Available for freelance projects on Upwork &amp; Fiverr, as well as full-time frontend and Webflow engineering roles.
+              Available for freelance projects on Upwork &amp; Fiverr, as well as full-time Full-Stack Web Developer and Webflow engineering roles.
             </p>
 
             <div className="space-y-4 pt-2">
@@ -128,7 +133,7 @@ const Contact = () => {
 
               {/* Phone */}
               <a
-                href="tel:01622704174"
+                href="tel:+8801622704174"
                 className="flex items-start gap-4 p-3.5 rounded-xl bg-[#101626] hover:bg-[#131b30] border border-gray-800 hover:border-[#008efb]/40 transition group"
               >
                 <div className="w-10 h-10 rounded-lg bg-[#008efb]/15 text-[#008efb] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
@@ -139,7 +144,7 @@ const Contact = () => {
                     Phone / WhatsApp
                   </span>
                   <span className="text-sm font-semibold text-white group-hover:text-[#008efb] transition-colors">
-                    01622704174
+                    +880 1622-704174
                   </span>
                 </div>
               </a>
@@ -154,13 +159,13 @@ const Contact = () => {
                     Location
                   </span>
                   <span className="text-sm font-semibold text-white">
-                    Dhaka, Bangladesh (Remote / On-site)
+                    Savar, Dhaka, Bangladesh (Remote / On-site)
                   </span>
                 </div>
               </div>
             </div>
 
-            {/* Social Links Bar (LinkedIn & GitHub only, no Twitter) */}
+            {/* Social Links Bar */}
             <div className="pt-4 border-t border-gray-800">
               <span className="text-xs font-bold text-gray-400 uppercase tracking-wider block mb-3">
                 Professional Profiles
@@ -192,7 +197,7 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Right Column: Contact Form (7 cols) */}
+        {/* Right Column: Contact Form */}
         <div className="lg:col-span-7">
           <div className="bg-[#0b0f19] rounded-2xl border border-gray-800 p-6 sm:p-10 shadow-xl">
             <h3 className="text-xl font-bold text-white mb-2">
@@ -217,8 +222,21 @@ const Contact = () => {
 
             {/* Error Toast */}
             {status.error && (
-              <div className="mb-6 p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs sm:text-sm">
-                {status.error}
+              <div className="mb-6 p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300 flex items-start gap-3">
+                <HiOutlineExclamationCircle className="text-xl text-rose-400 shrink-0 mt-0.5" />
+                <div className="text-xs sm:text-sm space-y-1">
+                  <p>{status.error}</p>
+                  <a
+                    href={`mailto:adelahammed.25@gmail.com?subject=${encodeURIComponent(
+                      formData.subject || "Portfolio Inquiry"
+                    )}&body=${encodeURIComponent(
+                      `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
+                    )}`}
+                    className="inline-block font-semibold text-[#008efb] hover:underline"
+                  >
+                    Open in your email app instead &rarr;
+                  </a>
+                </div>
               </div>
             )}
 
@@ -279,7 +297,7 @@ const Contact = () => {
                   name="subject"
                   value={formData.subject}
                   onChange={handleChange}
-                  placeholder="Website Redesign / Frontend Project"
+                  placeholder="Website Redesign / Full-Stack Project"
                   className="w-full px-4 py-3 rounded-xl border border-gray-800 bg-[#101626] text-white text-sm placeholder-gray-500 focus:outline-none focus:border-[#008efb] focus:ring-1 focus:ring-[#008efb] transition"
                 />
               </div>

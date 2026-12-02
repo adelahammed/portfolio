@@ -3,18 +3,19 @@ import {
   HiOutlineSparkles,
   HiOutlineBriefcase,
   HiOutlineCheckCircle,
+  HiOutlineAcademicCap,
+  HiOutlineCode,
 } from "react-icons/hi";
-import { SiUpwork, SiFiverr } from "react-icons/si";
 import { FaCode } from "react-icons/fa";
 
 const AboutMe = () => {
   const coreCompetencies = [
-    "HTML5 & Modern CSS3",
+    "React.js & Next.js",
+    "Node.js, Express & MongoDB",
     "JavaScript & TypeScript",
-    "React.js & Tailwind CSS",
-    "Webflow & WordPress",
-    "MongoDB Database",
-    "Responsive Web Design",
+    "Webflow, WordPress & Shopify",
+    "Tailwind CSS & Responsive UI",
+    "Client Communication & Mentoring",
   ];
 
   return (
@@ -31,12 +32,12 @@ const AboutMe = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-gray-400">
-          Four years of delivering high-performing web design, frontend architectures, and client success.
+          Four+ years of full-stack web engineering, agency collaboration, Webflow instruction, and global client delivery.
         </p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        {/* Left Column: Minimal Code-Inspired Design with Subtle Animation */}
+        {/* Left Column: Minimal Code-Inspired Design */}
         <div className="lg:col-span-5 relative">
           {/* Ambient Glow */}
           <div className="absolute inset-0 bg-gradient-to-tr from-[#008efb]/20 to-[#b16cea]/20 rounded-2xl blur-xl -z-10 animate-pulse-glow"></div>
@@ -67,13 +68,13 @@ const AboutMe = () => {
                 name: <span className="text-blue-300">string</span>;
               </p>
               <p className="pl-4 text-gray-400">
+                role: <span className="text-blue-300">string</span>;
+              </p>
+              <p className="pl-4 text-gray-400">
                 experience: <span className="text-blue-300">string</span>;
               </p>
               <p className="pl-4 text-gray-400">
-                specialties: <span className="text-blue-300">string[]</span>;
-              </p>
-              <p className="pl-4 text-gray-400">
-                marketplaces: &#123; fiverr: <span className="text-blue-300">string</span>; upwork: <span className="text-blue-300">string</span> &#125;;
+                organizations: <span className="text-blue-300">string[]</span>;
               </p>
               <p>&#125;</p>
               <br />
@@ -84,31 +85,31 @@ const AboutMe = () => {
               </p>
               <p className="pl-4">
                 <span className="text-gray-400">name:</span>{" "}
-                <span className="text-emerald-400">"Adel"</span>,
+                <span className="text-emerald-400">"Adel Uddin Ahammed"</span>,
               </p>
               <p className="pl-4">
                 <span className="text-gray-400">role:</span>{" "}
-                <span className="text-emerald-400">"Frontend Developer &amp; Web Designer"</span>,
+                <span className="text-emerald-400">"Full-Stack Web Developer"</span>,
               </p>
               <p className="pl-4">
                 <span className="text-gray-400">experience:</span>{" "}
                 <span className="text-emerald-400">"4+ Years"</span>,
               </p>
               <p className="pl-4">
-                <span className="text-gray-400">marketplaces:</span> &#123;
+                <span className="text-gray-400">organizations:</span> [
               </p>
               <p className="pl-8 text-cyan-300">
-                upwork: <span className="text-emerald-400">"Top Rated Freelancer ★"</span>,
+                "Wickedweb", "Shikhbe Shobai",
               </p>
               <p className="pl-8 text-cyan-300">
-                fiverr: <span className="text-emerald-400">"Level 2 Seller ★★★★★"</span>
+                "MyAlice", "WealCoder"
               </p>
-              <p className="pl-4">&#125;,</p>
+              <p className="pl-4">],</p>
               <p className="pl-4">
-                <span className="text-gray-400">skills:</span> [
+                <span className="text-gray-400">stack:</span> [
               </p>
               <p className="pl-8 text-yellow-300">
-                "React", "TypeScript", "Webflow", "WordPress", "Tailwind"
+                "React", "Next.js", "Node.js", "MongoDB", "Webflow"
               </p>
               <p className="pl-4">],</p>
               <p className="pl-4">
@@ -135,68 +136,55 @@ const AboutMe = () => {
               <span className="text-[11px] text-gray-400 font-medium">Years Exp</span>
             </div>
             <div className="p-3 bg-[#0b0f19] rounded-xl border border-gray-800">
-              <span className="block text-xl font-black text-[#b16cea]">100+</span>
-              <span className="text-[11px] text-gray-400 font-medium">Projects Built</span>
+              <span className="block text-xl font-black text-[#b16cea]">190+</span>
+              <span className="text-[11px] text-gray-400 font-medium">Projects Delivered</span>
             </div>
             <div className="p-3 bg-[#0b0f19] rounded-xl border border-gray-800">
-              <span className="block text-xl font-black text-emerald-400">5.0 ★</span>
-              <span className="text-[11px] text-gray-400 font-medium">Client Rating</span>
+              <span className="block text-xl font-black text-emerald-400">100%</span>
+              <span className="text-[11px] text-gray-400 font-medium">Job Success</span>
             </div>
           </div>
         </div>
 
-        {/* Right Column: Bio Narrative & Marketplace Badges */}
+        {/* Right Column: Bio Narrative & Work Highlights */}
         <div className="lg:col-span-7 space-y-6">
           <div className="space-y-4 text-gray-300 leading-relaxed text-base sm:text-lg">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
-              Transforming creative ideas into fast, responsive, and functional digital experiences.
+              Building scalable full-stack web applications and high-converting digital experiences.
             </h3>
             <p>
-              My name is <strong className="text-white">Adel</strong>, and I am a dedicated{" "}
-              <strong className="text-white">Frontend Developer</strong> with{" "}
-              <strong className="text-white">four years of hands-on experience</strong> in web design and development.
-              I specialize in crafting high-impact digital solutions using{" "}
-              <span className="text-white font-medium">HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, MongoDB, WordPress, and Webflow</span>.
+              My name is <strong className="text-white">Adel Uddin Ahammed</strong>, and I am a{" "}
+              <strong className="text-white">Full-Stack Web Developer</strong> with{" "}
+              <strong className="text-white">4+ years of hands-on experience</strong> delivering production websites and web applications. I work across{" "}
+              <span className="text-white font-medium">React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, Tailwind CSS, Webflow, and WordPress</span>.
             </p>
             <p className="text-sm sm:text-base text-gray-400">
-              Over the past four years, I have successfully partnered with global clients, agencies, and businesses across top freelance marketplaces. My focus is always on writing clean, scalable code and delivering pixel-perfect designs with exceptional attention to user experience.
+              Across remote and on-site roles at <strong className="text-gray-200">Wickedweb</strong>, <strong className="text-gray-200">MyAlice</strong>, and <strong className="text-gray-200">WealCoder</strong>, as well as teaching two Webflow batches as an instructor at <strong className="text-gray-200">Shikhbe Shobai</strong>, I have collaborated closely with teams and international clients to ship clean code, optimize live websites, and deliver over 190 successful projects worldwide.
             </p>
           </div>
 
-          {/* Freelance Marketplace Credentials */}
+          {/* Professional Highlights (Agency & Instruction) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
-            {/* Upwork Badge */}
-            <div className="p-4 rounded-xl bg-[#0b0f19] border border-gray-800 hover:border-[#14a800]/50 shadow-md transition-all group flex items-start gap-3.5">
-              <div className="w-11 h-11 rounded-xl bg-[#14a800]/15 text-[#14a800] flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition-transform">
-                <SiUpwork />
+            <div className="p-4 rounded-xl bg-[#0b0f19] border border-gray-800 hover:border-[#008efb]/50 shadow-md transition-all group flex items-start gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#008efb]/15 text-[#008efb] flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition-transform">
+                <HiOutlineCode />
               </div>
               <div>
-                <div className="flex items-center gap-2">
-                  <h4 className="text-sm font-bold text-white">Upwork</h4>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#14a800]/20 text-[#14a800] border border-[#14a800]/40">
-                    Top Rated
-                  </span>
-                </div>
+                <h4 className="text-sm font-bold text-white">Agency &amp; Remote Engineering</h4>
                 <p className="text-xs text-gray-400 mt-1 leading-normal">
-                  Recognized as a <strong className="text-gray-200">Top Rated Freelancer</strong> with a proven track record of successful client projects and verified quality.
+                  Built and maintained production Webflow, WordPress, Shopify, and MERN applications for teams at <strong className="text-gray-200">Wickedweb</strong>, <strong className="text-gray-200">MyAlice</strong>, and <strong className="text-gray-200">WealCoder</strong>.
                 </p>
               </div>
             </div>
 
-            {/* Fiverr Badge */}
-            <div className="p-4 rounded-xl bg-[#0b0f19] border border-gray-800 hover:border-[#1dbf73]/50 shadow-md transition-all group flex items-start gap-3.5">
-              <div className="w-11 h-11 rounded-xl bg-[#1dbf73]/15 text-[#1dbf73] flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition-transform">
-                <SiFiverr />
+            <div className="p-4 rounded-xl bg-[#0b0f19] border border-gray-800 hover:border-[#b16cea]/50 shadow-md transition-all group flex items-start gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#b16cea]/15 text-[#b16cea] flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition-transform">
+                <HiOutlineAcademicCap />
               </div>
               <div>
-                <div className="flex items-center gap-2">
-                  <h4 className="text-sm font-bold text-white">Fiverr</h4>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#1dbf73]/20 text-[#1dbf73] border border-[#1dbf73]/40">
-                    Level 2 Seller
-                  </span>
-                </div>
+                <h4 className="text-sm font-bold text-white">Webflow Instructor &amp; Global Delivery</h4>
                 <p className="text-xs text-gray-400 mt-1 leading-normal">
-                  Earned <strong className="text-gray-200">Level 2 Seller</strong> status through consistent 5-star ratings, on-time deliveries, and repeat client relationships.
+                  Mentored two student cohorts at <strong className="text-gray-200">Shikhbe Shobai</strong> while delivering 190+ client orders and contracts with a 4.9★–100% track record.
                 </p>
               </div>
             </div>
@@ -231,10 +219,10 @@ const AboutMe = () => {
             </a>
 
             <a
-              href="#projects"
+              href="#experience"
               className="inline-flex items-center gap-2 bg-[#101626] text-gray-200 border border-gray-800 hover:border-[#008efb]/50 hover:text-white px-6 py-3 rounded-xl font-semibold shadow-xs transition-all duration-300"
             >
-              <span>Explore My Work</span>
+              <span>View My Experience</span>
             </a>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import { HiArrowRight, HiSparkles, HiOutlineChatAlt2 } from "react-icons/hi";
-import { FaReact, FaJsSquare, FaGitAlt } from "react-icons/fa";
-import { SiTailwindcss, SiVite, SiWebflow } from "react-icons/si";
+import { FaReact, FaNodeJs, FaGitAlt } from "react-icons/fa";
+import { SiTailwindcss, SiNextdotjs, SiWebflow, SiMongodb } from "react-icons/si";
 import heroImg from "../assets/adel-ahammed-full-stack-web-developer-webflow-expert.jpg";
 
 const Hero = () => {
@@ -22,7 +22,7 @@ const Hero = () => {
           {/* Status Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-[#008efb]/10 border border-[#008efb]/30 text-[#008efb] text-xs sm:text-sm font-semibold shadow-inner max-w-full">
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-            <span className="truncate">Available for Hire &amp; Projects • 4 Years Experience</span>
+            <span className="truncate">Available for Hire &amp; Projects • 4+ Years Experience</span>
           </div>
 
           {/* Heading */}
@@ -33,19 +33,21 @@ const Hero = () => {
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
               Adel —{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008efb] via-[#52a5ff] to-[#b16cea]">
-                Frontend Developer
+                Full-Stack Web Developer
               </span>
             </h1>
           </div>
 
           {/* Description */}
           <p className="text-sm sm:text-base lg:text-lg text-gray-300 max-w-2xl leading-relaxed">
-            I craft clean, fast, and responsive modern web applications with{" "}
+            I craft clean, fast, and scalable modern web applications with{" "}
             <span className="text-white font-semibold">React.js</span>,{" "}
-            <span className="text-white font-semibold">JavaScript (ES6+)</span>,{" "}
+            <span className="text-white font-semibold">Next.js</span>,{" "}
+            <span className="text-white font-semibold">Node.js</span>,{" "}
+            <span className="text-white font-semibold">MongoDB</span>,{" "}
             <span className="text-white font-semibold">Tailwind CSS</span>, and{" "}
             <span className="text-white font-semibold">Webflow</span>.
-            Dedicated to writing maintainable code and bringing intuitive user experiences to life.
+            Dedicated to writing maintainable full-stack code and bringing intuitive digital experiences to life.
           </p>
 
           {/* Action Buttons */}
@@ -86,17 +88,20 @@ const Hero = () => {
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-[#008efb]/40 transition">
                 <FaReact className="text-[#008efb] text-base" /> React.js
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-yellow-500/40 transition">
-                <FaJsSquare className="text-yellow-400 text-base" /> JavaScript (ES6+)
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-white/40 transition">
+                <SiNextdotjs className="text-white text-base" /> Next.js
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-emerald-500/40 transition">
+                <FaNodeJs className="text-emerald-400 text-base" /> Node.js
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-emerald-500/40 transition">
+                <SiMongodb className="text-emerald-500 text-base" /> MongoDB
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-cyan-500/40 transition">
                 <SiTailwindcss className="text-cyan-400 text-base" /> Tailwind CSS
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-[#008efb]/40 transition">
                 <SiWebflow className="text-[#146ef5] text-base" /> Webflow
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-purple-500/40 transition">
-                <SiVite className="text-purple-400 text-base" /> Vite
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0e1424] text-gray-200 font-medium border border-gray-800 hover:border-orange-500/40 transition">
                 <FaGitAlt className="text-orange-400 text-base" /> Git &amp; GitHub
@@ -105,7 +110,7 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right Column: Prominent Large Profile Image Showcase without Overlaps */}
+        {/* Right Column: Prominent Large Profile Image Showcase */}
         <div className="lg:col-span-5 relative flex items-center justify-center pt-4 lg:pt-0">
           {/* Subtle Ambient Backing Glow */}
           <div className="absolute -inset-3 sm:-inset-5 bg-gradient-to-tr from-[#008efb]/25 via-transparent to-[#b16cea]/25 rounded-[36px] blur-2xl -z-10 animate-pulse-glow"></div>
@@ -116,22 +121,22 @@ const Hero = () => {
               {/* Full-bleed Portrait Photo */}
               <img
                 src={heroImg}
-                alt="Adel - Frontend Developer & Webflow Expert"
+                alt="Adel Uddin Ahammed - Full-Stack Web Developer & Webflow Expert"
                 className="w-full h-full object-cover object-top filter contrast-[1.04] brightness-95 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700"
               />
 
               {/* Bottom Gradient Fade for Contrast */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#07090e] via-[#07090e]/25 to-transparent pointer-events-none"></div>
 
-              {/* Clean Bottom Glass Info Bar with 4+ Years Experience */}
+              {/* Clean Bottom Glass Info Bar */}
               <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-[#0b0f19]/90 backdrop-blur-md border border-gray-800/90 shadow-xl flex items-center justify-between z-10">
                 <div className="overflow-hidden">
                   <h4 className="text-white font-extrabold text-sm sm:text-base tracking-tight flex items-center gap-2">
-                    Adel
+                    Adel Uddin Ahammed
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse inline-block shrink-0"></span>
                   </h4>
                   <p className="text-[11px] sm:text-xs text-[#008efb] font-semibold mt-0.5 truncate">
-                    Frontend Developer &amp; Web Designer
+                    Full-Stack Web Developer &amp; Webflow Expert
                   </p>
                   <p className="text-[10px] sm:text-[11px] text-gray-300 font-medium mt-0.5">
                     4+ Years Experience

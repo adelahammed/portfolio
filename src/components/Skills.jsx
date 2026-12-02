@@ -25,8 +25,31 @@ import {
   HiOutlineServer,
   HiOutlineTerminal,
   HiOutlineDeviceMobile,
+  HiOutlineColorSwatch,
   HiOutlineSparkles,
 } from "react-icons/hi";
+
+const AdobeBadge = ({ label, bg, border, text, className = "" }) => (
+  <span
+    className={`inline-flex items-center justify-center w-7 h-7 rounded-md font-extrabold text-xs tracking-tighter border ${className}`}
+    style={{ backgroundColor: bg, borderColor: border, color: text }}
+    aria-hidden="true"
+  >
+    {label}
+  </span>
+);
+
+const PhotoshopIcon = ({ className }) => (
+  <AdobeBadge label="Ps" bg="#001E36" border="#31A8FF" text="#31A8FF" className={className} />
+);
+
+const IllustratorIcon = ({ className }) => (
+  <AdobeBadge label="Ai" bg="#330000" border="#FF9A00" text="#FF9A00" className={className} />
+);
+
+const PremiereProIcon = ({ className }) => (
+  <AdobeBadge label="Pr" bg="#00005B" border="#9999FF" text="#9999FF" className={className} />
+);
 
 const categories = [
   { id: "all", name: "All Skills" },
@@ -34,6 +57,7 @@ const categories = [
   { id: "CMS & No-Code", name: "CMS & No-Code", icon: HiOutlineDeviceMobile },
   { id: "Backend & Database", name: "Backend & Database", icon: HiOutlineServer },
   { id: "Tools & Deployment", name: "Tools & Deployment", icon: HiOutlineTerminal },
+  { id: "Design & Creative", name: "Design & Creative Tools", icon: HiOutlineColorSwatch },
 ];
 
 const skillsList = [
@@ -188,6 +212,32 @@ const skillsList = [
     bgGlow: "group-hover:bg-red-500/10",
     tag: "Package Management",
   },
+
+  // Design & Creative Tools
+  {
+    name: "Adobe Photoshop",
+    category: "Design & Creative",
+    icon: PhotoshopIcon,
+    iconColor: "",
+    bgGlow: "group-hover:bg-[#31A8FF]/10",
+    tag: "Photo Editing & UI Graphics",
+  },
+  {
+    name: "Adobe Illustrator",
+    category: "Design & Creative",
+    icon: IllustratorIcon,
+    iconColor: "",
+    bgGlow: "group-hover:bg-[#FF9A00]/10",
+    tag: "Vector & Brand Design",
+  },
+  {
+    name: "Adobe Premiere Pro",
+    category: "Design & Creative",
+    icon: PremiereProIcon,
+    iconColor: "",
+    bgGlow: "group-hover:bg-[#9999FF]/10",
+    tag: "Video Editing & Motion",
+  },
 ];
 
 const Skills = () => {
@@ -215,7 +265,7 @@ const Skills = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-gray-400">
-          The core technologies, frameworks, and modern tools I leverage to build blazing-fast web solutions.
+          The core technologies, full-stack frameworks, and creative tools I leverage to build blazing-fast web solutions.
         </p>
       </div>
 
@@ -236,7 +286,7 @@ const Skills = () => {
         ))}
       </div>
 
-      {/* Distinct Skills Grid: Sleek Dark Glass Cards */}
+      {/* Distinct Skills Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
         {filteredSkills.map((skill) => {
           const Icon = skill.icon;
@@ -253,7 +303,7 @@ const Skills = () => {
               <div className="relative z-10 flex items-center justify-between gap-4">
                 {/* Left: Icon & Names */}
                 <div className="flex items-center gap-3.5">
-                  <div className="w-13 h-13 rounded-xl bg-[#111726] border border-gray-800 flex items-center justify-center text-2xl group-hover:scale-110 group-hover:border-[#008efb]/40 transition-all duration-300 shadow-inner">
+                  <div className="w-13 h-13 rounded-xl bg-[#111726] border border-gray-800 flex items-center justify-center text-2xl group-hover:scale-110 group-hover:border-[#008efb]/40 transition-all duration-300 shadow-inner shrink-0">
                     <Icon className={skill.iconColor} />
                   </div>
 
@@ -283,7 +333,7 @@ const Skills = () => {
       {/* Bottom Summary Bar */}
       <div className="mt-12 text-center">
         <p className="text-xs sm:text-sm text-gray-400">
-          Proficient in transforming design specs into responsive, SEO-friendly, and maintainable production code.
+          Proficient in transforming design specs into responsive, SEO-friendly, and maintainable full-stack production code.
         </p>
       </div>
     </section>

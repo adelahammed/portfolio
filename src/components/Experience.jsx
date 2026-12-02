@@ -1,184 +1,294 @@
 import {
   HiOutlineBriefcase,
   HiOutlineCalendar,
-  HiOutlineLocationMarker,
   HiOutlineCheckCircle,
-  HiOutlineSparkles,
+  HiExternalLink,
+  HiOutlineGlobeAlt,
 } from "react-icons/hi";
-import { FaLaptopCode, FaHandsHelping, FaAward } from "react-icons/fa";
+import { SiUpwork, SiFiverr } from "react-icons/si";
+import wickedwebLogo from "../assets/logos/wickedweb.png";
+import shikhbeLogo from "../assets/logos/shikhbeshobai.png";
+import myaliceLogo from "../assets/logos/myalice.png";
+import wealcoderLogo from "../assets/logos/wealcoder.webp";
 
-const experiences = [
+const workExperiences = [
   {
-    role: "Frontend Developer Trainee / Intern",
-    company: "Software Development Firm / Tech Lab",
-    location: "Dhaka, Bangladesh",
-    period: "Jan 2024 – Jun 2024",
-    type: "Internship / Practical Training",
-    badgeColor: "bg-blue-50 text-blue-700 border-blue-200",
+    role: "Web Developer (Remote)",
+    company: "Wickedweb",
+    logo: wickedwebLogo,
+    logoBg: "bg-white",
+    period: "Mar 2025 – Jul 2026",
+    type: "Remote",
     responsibilities: [
-      "Engineered reusable and accessible React components according to Figma design specifications.",
-      "Integrated RESTful APIs, handled asynchronous state loading states, and reduced unnecessary re-renders.",
-      "Adopted professional Git workflow (feature branching, clean commit messages, code review PRs).",
-      "Collaborated in Agile sprints with team members to resolve UI bugs and enhance responsiveness.",
+      "Design and develop responsive websites using Webflow.",
+      "Manage ongoing website maintenance, updates, and optimization.",
+      "Collaborate with developers on Shopify projects and provide development assistance.",
+      "Support WordPress projects through development assistance and technical collaboration.",
+      "Communicate with clients, understand their requirements, and provide project updates.",
     ],
-    technologies: ["React.js", "Tailwind CSS", "JavaScript ES6+", "Git", "REST APIs"],
+    tags: ["Webflow", "Shopify", "WordPress", "Client Communication"],
   },
   {
-    role: "Independent & Freelance Web Developer",
-    company: "Self-Employed / Client Work",
-    location: "Remote",
-    period: "2023 – Present",
-    type: "Freelance & Projects",
-    badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    role: "Webflow Instructor",
+    company: "Shikhbe Shobai",
+    logo: shikhbeLogo,
+    logoBg: "bg-white",
+    period: "Jul 2024 – May 2025",
+    type: "Instructor",
     responsibilities: [
-      "Designed and deployed responsive web interfaces for multiple clients and personal portfolio initiatives.",
-      "Delivered pixel-perfect mobile-first designs with Tailwind CSS achieving top Lighthouse performance scores.",
-      "Configured automated deployments and DNS hosting setups on Vercel and Netlify.",
-      "Communicated directly with project stakeholders to gather requirements and iterate based on feedback.",
+      "Conducted Webflow courses for two batches, teaching students how to design and develop responsive websites.",
     ],
-    technologies: ["React", "HTML5/CSS3", "JavaScript", "Tailwind CSS", "Vercel"],
+    tags: ["Webflow", "Responsive Design", "Mentorship"],
   },
   {
-    role: "Academic Project Lead & Developer",
-    company: "University Software Lab",
-    location: "Dhaka, Bangladesh",
-    period: "2023 – 2024",
-    type: "Academic & Team Project",
-    badgeColor: "bg-purple-50 text-purple-700 border-purple-200",
+    role: "Web Developer (Remote)",
+    company: "MyAlice",
+    logo: myaliceLogo,
+    logoBg: "bg-[#043927]",
+    period: "Feb 2023 – May 2023",
+    type: "Remote",
+    responsibilities: ["Maintain and update company website."],
+    tags: ["Web Development", "Website Maintenance"],
+  },
+  {
+    role: "Webflow Developer (On-site)",
+    company: "WealCoder",
+    logo: wealcoderLogo,
+    logoBg: "bg-white",
+    period: "Feb 2022 – Jan 2023",
+    type: "On-site",
     responsibilities: [
-      "Spearheaded the frontend architecture for a multi-page web portal as part of the academic capstone.",
-      "Coordinated task delegation among 3 team members and conducted internal code walkthroughs.",
-      "Implemented clean form validations, authentication flow, and local state persistence.",
+      "Created Webflow templates and delivered customized websites to clients.",
     ],
-    technologies: ["JavaScript", "Bootstrap 5", "Node.js Basics", "Database Systems"],
+    tags: ["Webflow", "Templates", "Custom Websites"],
   },
 ];
 
-const valueProps = [
+const marketplaceExperiences = [
   {
-    icon: FaLaptopCode,
-    title: "Rapid Onboarding",
-    desc: "Solid foundational knowledge in React 19, modern JavaScript, and Git ensures minimal ramp-up time.",
+    role: "Full-Stack Developer",
+    marketplace: "Upwork",
+    icon: SiUpwork,
+    accentColor: "#14a800",
+    badgeClass: "bg-[#14a800]/15 text-[#14a800] border-[#14a800]/30",
+    period: "2017 – Present",
+    metrics: "40+ jobs completed • 100% Job Success",
+    url: "https://www.upwork.com/freelancers/~017a87567afb6e8f42",
+    urlLabel: "upwork.com/freelancers/~017a87567afb6e8f42",
+    summary:
+      "Delivering end-to-end full-stack web applications, responsive Webflow builds, and custom WordPress solutions for international clients with a 100% Job Success score.",
   },
   {
-    icon: HiOutlineSparkles,
-    title: "High Energy & Drive",
-    desc: "Passionate about writing clean code, actively taking feedback, and solving complex problems with enthusiasm.",
-  },
-  {
-    icon: FaHandsHelping,
-    title: "Team Player",
-    desc: "Thrives in collaborative environments with respectful communication and strong empathy for peers.",
-  },
-  {
-    icon: FaAward,
-    title: "Modern Best Practices",
-    desc: "Trained on the latest tools (Vite, Tailwind v4, Component-driven design) with zero outdated baggage.",
+    role: "Full-Stack Developer",
+    marketplace: "Fiverr",
+    icon: SiFiverr,
+    accentColor: "#1dbf73",
+    badgeClass: "bg-[#1dbf73]/15 text-[#1dbf73] border-[#1dbf73]/30",
+    period: "2020 – Present",
+    metrics: "150+ Orders completed • 4.9 Rating",
+    url: "https://www.fiverr.com/adel_250",
+    urlLabel: "fiverr.com/adel_250",
+    summary:
+      "Completed 150+ client orders across React, Webflow, and WordPress development, maintaining a 4.9-star average rating and repeat international clientele.",
   },
 ];
 
 const Experience = () => {
   return (
-    <section id="experience" className="py-24 px-6 md:px-12 max-w-7xl mx-auto bg-gray-50/50">
+    <section
+      id="experience"
+      className="py-20 sm:py-24 px-4 sm:px-6 md:px-12 max-w-7xl mx-auto relative"
+    >
+      {/* Background Glows */}
+      <div className="absolute top-1/3 left-0 w-80 h-80 bg-[#008efb]/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+      <div className="absolute bottom-10 right-0 w-80 h-80 bg-[#b16cea]/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/60 text-blue-700 text-xs font-semibold uppercase tracking-wider">
-          <HiOutlineBriefcase className="text-blue-600 text-sm" />
-          <span>Practical Background</span>
+        <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#008efb]/10 border border-[#008efb]/30 text-[#008efb] text-xs font-semibold uppercase tracking-wider">
+          <HiOutlineBriefcase className="text-[#008efb] text-sm" />
+          <span>Career Journey</span>
         </div>
 
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-          Work <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Experience</span>
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+          Work &amp; Marketplace{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008efb] to-[#b16cea]">
+            Experience
+          </span>
         </h2>
 
-        <p className="text-base sm:text-lg text-gray-600">
-          My practical internships, freelance endeavors, and collaborative project experience demonstrating hands-on readiness.
+        <p className="text-base sm:text-lg text-gray-400">
+          Four+ years of agency engineering, Webflow instruction, and global freelance marketplace delivery.
         </p>
       </div>
 
-      {/* Experience Timeline Cards */}
-      <div className="max-w-4xl mx-auto space-y-8 mb-16">
-        {experiences.map((exp, index) => (
-          <div
-            key={index}
-            className="bg-white rounded-2xl border border-gray-200/90 p-6 sm:p-8 shadow-xs hover:shadow-lg hover:border-blue-300 transition-all duration-300 relative"
-          >
-            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
-              <div>
-                <span className={`inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full border mb-2 ${exp.badgeColor}`}>
-                  {exp.type}
-                </span>
-                <h3 className="text-xl font-bold text-gray-900">
-                  {exp.role}
-                </h3>
-                <p className="text-sm font-semibold text-blue-600 mt-0.5">
-                  {exp.company}
-                </p>
-              </div>
-
-              <div className="flex flex-col sm:items-end text-xs text-gray-500 gap-1 shrink-0">
-                <span className="flex items-center gap-1 font-medium text-gray-700">
-                  <HiOutlineCalendar className="text-blue-600" />
-                  {exp.period}
-                </span>
-                <span className="flex items-center gap-1">
-                  <HiOutlineLocationMarker className="text-gray-400" />
-                  {exp.location}
-                </span>
-              </div>
-            </div>
-
-            {/* Responsibilities list */}
-            <ul className="space-y-2 mb-5">
-              {exp.responsibilities.map((task, idx) => (
-                <li key={idx} className="flex items-start gap-2.5 text-sm text-gray-700">
-                  <HiOutlineCheckCircle className="text-blue-600 text-base shrink-0 mt-0.5" />
-                  <span className="leading-relaxed">{task}</span>
-                </li>
-              ))}
-            </ul>
-
-            {/* Technologies used */}
-            <div className="pt-4 border-t border-gray-100 flex flex-wrap items-center gap-2">
-              <span className="text-xs font-bold uppercase text-gray-400 mr-1">
-                Tech:
-              </span>
-              {exp.technologies.map((tech) => (
-                <span
-                  key={tech}
-                  className="px-2.5 py-0.5 rounded-md text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100"
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
+      {/* Part 1: Work Experience */}
+      <div className="mb-16">
+        <div className="flex items-center gap-3 mb-8">
+          <div className="w-10 h-10 rounded-xl bg-[#008efb]/15 border border-[#008efb]/30 text-[#008efb] flex items-center justify-center text-xl">
+            <HiOutlineBriefcase />
           </div>
-        ))}
-      </div>
-
-      {/* Why Hire Me as a Fresher Callout Card */}
-      <div className="max-w-4xl mx-auto bg-white rounded-2xl border border-blue-200/80 p-8 shadow-sm">
-        <div className="text-center max-w-xl mx-auto mb-8 space-y-1">
-          <h3 className="text-xl sm:text-2xl font-bold text-gray-900">
-            Why Hire Me as a Fresher Developer?
-          </h3>
-          <p className="text-sm text-gray-500">
-            What I bring to your engineering team from day one.
-          </p>
+          <div>
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
+              Work Experience
+            </h3>
+            <p className="text-xs sm:text-sm text-gray-400">
+              Full-time, remote, and instructional roles across agencies &amp; tech teams
+            </p>
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          {valueProps.map((item) => {
-            const Icon = item.icon;
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          {workExperiences.map((exp) => (
+            <div
+              key={`${exp.company}-${exp.period}`}
+              className="group relative bg-[#0b0f19]/90 backdrop-blur-sm border border-gray-800/80 hover:border-[#008efb]/50 rounded-2xl p-6 shadow-xl shadow-black/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between overflow-hidden"
+            >
+              <div>
+                {/* Header Row */}
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
+                  <div className="space-y-1.5">
+                    <div className="flex items-center gap-2.5 flex-wrap">
+                      <span className="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#008efb]/10 text-[#008efb] border border-[#008efb]/30">
+                        {exp.type}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-xs text-gray-400 font-medium">
+                        <HiOutlineCalendar className="text-[#008efb]" />
+                        {exp.period}
+                      </span>
+                    </div>
+
+                    <h4 className="text-lg sm:text-xl font-bold text-white group-hover:text-[#008efb] transition-colors">
+                      {exp.role}
+                    </h4>
+
+                    {/* Company Logo Thumbnail Before Company Name */}
+                    <div className="flex items-center gap-2.5 pt-1">
+                      <div
+                        className={`w-9 h-9 rounded-lg p-1 flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${exp.logoBg}`}
+                      >
+                        <img
+                          src={exp.logo}
+                          alt={`${exp.company} logo`}
+                          loading="lazy"
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <span className="text-sm sm:text-base font-bold text-gray-200">
+                        {exp.company}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Responsibilities */}
+                <ul className="space-y-2 mb-5">
+                  {exp.responsibilities.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed"
+                    >
+                      <HiOutlineCheckCircle className="text-[#008efb] text-base shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Tags */}
+              <div className="pt-4 border-t border-gray-800/80 flex flex-wrap gap-1.5">
+                {exp.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-2.5 py-1 text-[11px] font-medium rounded-md bg-[#101626] text-gray-300 border border-gray-800"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#008efb] to-[#b16cea] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Part 2: Freelance Marketplace Experience */}
+      <div>
+        <div className="flex items-center gap-3 mb-8">
+          <div className="w-10 h-10 rounded-xl bg-[#b16cea]/15 border border-[#b16cea]/30 text-[#b16cea] flex items-center justify-center text-xl">
+            <HiOutlineGlobeAlt />
+          </div>
+          <div>
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
+              Freelance Marketplace Experience
+            </h3>
+            <p className="text-xs sm:text-sm text-gray-400">
+              Verified client success across leading global freelance platforms
+            </p>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {marketplaceExperiences.map((mkt) => {
+            const LogoIcon = mkt.icon;
             return (
-              <div key={item.title} className="flex items-start gap-3.5 p-4 rounded-xl bg-blue-50/40 border border-blue-100/60">
-                <div className="w-10 h-10 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-xs">
-                  <Icon className="text-lg" />
+              <div
+                key={mkt.marketplace}
+                className="group relative bg-[#0b0f19]/90 backdrop-blur-sm border border-gray-800/80 hover:border-[#008efb]/50 rounded-2xl p-6 sm:p-7 shadow-xl shadow-black/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between overflow-hidden"
+              >
+                <div className="space-y-4">
+                  {/* Top Meta */}
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <span
+                      className={`inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full border ${mkt.badgeClass}`}
+                    >
+                      {mkt.metrics}
+                    </span>
+
+                    <span className="inline-flex items-center gap-1 text-xs text-gray-400 font-medium">
+                      <HiOutlineCalendar className="text-[#008efb]" />
+                      {mkt.period}
+                    </span>
+                  </div>
+
+                  {/* Role */}
+                  <h4 className="text-lg sm:text-xl font-bold text-white group-hover:text-[#008efb] transition-colors">
+                    {mkt.role}
+                  </h4>
+
+                  {/* Marketplace Logo Thumbnail Before Marketplace Name */}
+                  <div className="flex items-center gap-3">
+                    <div
+                      className="w-10 h-10 rounded-xl flex items-center justify-center border border-gray-700/80 bg-[#101626] shrink-0 shadow-sm"
+                      style={{ color: mkt.accentColor }}
+                    >
+                      <LogoIcon className="text-2xl" />
+                    </div>
+                    <span className="text-base sm:text-lg font-extrabold text-white">
+                      {mkt.marketplace}
+                    </span>
+                  </div>
+
+                  <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                    {mkt.summary}
+                  </p>
                 </div>
-                <div>
-                  <h4 className="text-sm font-bold text-gray-900 mb-1">{item.title}</h4>
-                  <p className="text-xs text-gray-600 leading-relaxed">{item.desc}</p>
+
+                {/* Profile Link */}
+                <div className="mt-5 pt-4 border-t border-gray-800/80">
+                  <a
+                    href={mkt.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#008efb] hover:text-[#b16cea] transition truncate max-w-full"
+                  >
+                    <span className="truncate">{mkt.urlLabel}</span>
+                    <HiExternalLink className="shrink-0" />
+                  </a>
                 </div>
+
+                <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#008efb] to-[#b16cea] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
             );
           })}

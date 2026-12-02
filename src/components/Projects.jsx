@@ -5,11 +5,11 @@ import { FaGithub, FaReact, FaWordpress } from "react-icons/fa";
 import { SiWebflow } from "react-icons/si";
 
 const Projects = () => {
-  const [activeTab, setActiveTab] = useState("react");
+  const [activeTab, setActiveTab] = useState("webflow");
 
   const tabIcons = {
-    react: FaReact,
     webflow: SiWebflow,
+    react: FaReact,
     wordpress: FaWordpress,
   };
 
@@ -35,11 +35,11 @@ const Projects = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-gray-400">
-          Real-world client and production projects across React applications, custom Webflow platforms, and WordPress websites.
+          Real-world client and production projects across custom Webflow platforms, React applications, and WordPress websites.
         </p>
       </div>
 
-      {/* Three Project Category Tabs */}
+      {/* Three Project Category Tabs (Webflow first, then React, then WordPress) */}
       <div className="flex flex-wrap items-center justify-center gap-3 mb-14">
         {projectTabs.map((tab) => {
           const Icon = tabIcons[tab.id];
@@ -138,7 +138,7 @@ const Projects = () => {
                   </a>
                 )}
 
-                {/* GitHub button strictly for React projects */}
+                {/* GitHub button strictly for React projects with repo link */}
                 {project.tab === "react" && project.github && (
                   <a
                     href={project.github}

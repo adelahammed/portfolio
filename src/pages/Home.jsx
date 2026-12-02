@@ -1,8 +1,12 @@
-import Hero from '../components/Hero';
-import AboutMe from '../components/AboutMe';
-import Skills from '../components/Skills';
-import Projects from '../components/Projects';
-import Contact from '../components/Contact';
+import Hero from "../components/Hero";
+import AboutMe from "../components/AboutMe";
+import Skills from "../components/Skills";
+import Projects from "../components/Projects";
+import Experience from "../components/Experience";
+import ClientReviews from "../components/ClientReviews";
+import Education from "../components/Education";
+import Training from "../components/Training";
+import Contact from "../components/Contact";
 
 const Home = () => {
   return (
@@ -11,6 +15,10 @@ const Home = () => {
       <AboutMe />
       <Skills />
       <Projects />
+      <Experience />
+      <ClientReviews />
+      <Education />
+      <Training />
       <Contact />
     </main>
   );
