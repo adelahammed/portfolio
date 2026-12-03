@@ -3,7 +3,7 @@ import { HiOutlineSparkles, HiStar, HiX } from "react-icons/hi";
 import { reviewsData, quoteMark } from "../data/reviews";
 
 const ReviewCard = ({ review, clamp = false }) => (
-  <div className="group relative bg-[#0b0f19]/90 backdrop-blur-sm border border-gray-800/80 hover:border-[#008efb]/50 rounded-2xl p-6 shadow-xl shadow-black/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between gap-5 overflow-hidden">
+  <div className="group relative bg-[#0b0f19]/90 backdrop-blur-sm border border-gray-800/80 hover:border-[#008efb]/50 rounded-2xl p-6 shadow-xl shadow-black/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between gap-5">
     {/* Top Quote & Rating */}
     <div className="space-y-4">
       <div className="flex items-center justify-between">
@@ -13,7 +13,10 @@ const ReviewCard = ({ review, clamp = false }) => (
           aria-hidden="true"
           className="w-7 h-7 opacity-80"
         />
-        <div className="flex items-center gap-0.5 text-amber-400 text-sm" aria-label="5 out of 5 stars">
+        <div
+          className="flex items-center gap-0.5 text-amber-400 text-sm"
+          aria-label="5 out of 5 stars"
+        >
           <HiStar />
           <HiStar />
           <HiStar />
@@ -57,14 +60,16 @@ const ReviewCard = ({ review, clamp = false }) => (
               loading="lazy"
               className="w-4 h-4 rounded-xs object-contain shrink-0"
             />
-            <span className="text-xs text-gray-400 truncate">{review.country}</span>
+            <span className="text-xs text-gray-400 truncate">
+              {review.country}
+            </span>
           </div>
         </div>
       </div>
     </div>
 
     {/* Bottom Hover Accent Line */}
-    <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#008efb] to-[#b16cea] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+    <div className="absolute bottom-0 left-3 right-3 h-[2px] bg-gradient-to-r from-[#008efb] to-[#b16cea] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full"></div>
   </div>
 );
 
@@ -152,7 +157,7 @@ const ClientReviews = () => {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 bg-[#0b0f19] border-b border-gray-800">
+            <div className="shrink-0 flex items-center justify-between gap-4 px-6 sm:px-8 py-5 bg-[#0b0f19] border-b border-gray-800">
               <div>
                 <h3
                   id="all-reviews-title"
@@ -178,11 +183,13 @@ const ClientReviews = () => {
               </button>
             </div>
 
-            {/* Modal Body */}
-            <div className="p-6 sm:p-8 overflow-y-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {reviewsData.map((review) => (
-                <ReviewCard key={review.id} review={review} />
-              ))}
+            {/* Scrollable Modal Body */}
+            <div className="flex-1 min-h-0 overflow-y-auto p-6 sm:p-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+                {reviewsData.map((review) => (
+                  <ReviewCard key={review.id} review={review} />
+                ))}
+              </div>
             </div>
           </div>
         </div>

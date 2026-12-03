@@ -63,7 +63,7 @@ export const projectsData = [
       "An exclusively curated luxury wedding planning web platform featuring prestigious venues, photographers, bespoke florists, master caterers, service browsing, and user authentication.",
     technologies: ["React.js", "Tailwind CSS", "Responsive UI", "Vercel"],
     live: "https://wedplan-client-omega-nine.vercel.app/",
-    github: null,
+    github: "https://github.com/adelahammed/wedplan-client",
   },
   {
     id: "react-2",

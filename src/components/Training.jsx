@@ -3,19 +3,15 @@ import {
   HiOutlineCalendar,
   HiOutlineClock,
 } from "react-icons/hi";
-import phLogo from "../assets/logos/programminghero.svg";
-import eshikhonLogo from "../assets/logos/eshikhon.png";
-import saifursLogo from "../assets/logos/saifurs.png";
-import shikhbeLogo from "../assets/logos/shikhbeshobai.png";
-import coderstrustLogo from "../assets/logos/coderstrust.png";
 import bccLogo from "../assets/logos/bcc.svg";
 
 const trainings = [
   {
     title: "AI-Driven Full Stack Web Engineering",
     organization: "Programming Hero",
-    logo: phLogo,
+    logo: "/Programming hero.jpeg",
     logoBg: "bg-[#111726]",
+    imgClass: "w-full h-full object-cover",
     year: "2026",
     duration: "6 Months",
     description:
@@ -24,8 +20,9 @@ const trainings = [
   {
     title: "Advanced SEO Live Course (Search Engine Optimization)",
     organization: "Eshikhon",
-    logo: eshikhonLogo,
-    logoBg: "bg-white",
+    logo: "/Eshikhon.jpeg",
+    logoBg: "bg-white p-1",
+    imgClass: "w-full h-full object-contain",
     year: "2024",
     duration: "4 Months",
     description:
@@ -34,8 +31,9 @@ const trainings = [
   {
     title: "English Skill Development Program",
     organization: "Saifur's",
-    logo: saifursLogo,
+    logo: "/saifurs.jpeg",
     logoBg: "bg-white",
+    imgClass: "w-full h-full object-cover",
     year: "2024",
     duration: "3 Months",
     description:
@@ -44,8 +42,9 @@ const trainings = [
   {
     title: "Full Stack Web Development",
     organization: "Shikhbe Shobai",
-    logo: shikhbeLogo,
-    logoBg: "bg-white",
+    logo: "/shikhbe-shobai.png",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     year: "2022",
     duration: "6 Months",
     description:
@@ -54,8 +53,9 @@ const trainings = [
   {
     title: "Responsive Web Design",
     organization: "CodersTrust",
-    logo: coderstrustLogo,
-    logoBg: "bg-[#0d1528]",
+    logo: "/Coderstrust.png",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     year: "2020",
     duration: "8 Months",
     description:
@@ -66,7 +66,8 @@ const trainings = [
       "Graphics Design & Multimedia (Animation, Audio, & Video Editing, Photo Editing)",
     organization: "BKIICT of Bangladesh Computer Council (BCC)",
     logo: bccLogo,
-    logoBg: "bg-white",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     year: "2017",
     duration: "7 Months",
     description:
@@ -130,18 +131,18 @@ const Training = () => {
               </h3>
 
               {/* Training Company Logo Thumbnail Before Organization Name */}
-              <div className="flex items-center gap-2.5 pt-0.5">
+              <div className="flex items-center gap-3.5 pt-0.5">
                 <div
-                  className={`w-10 h-10 rounded-lg p-1.5 flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${item.logoBg}`}
+                  className={`w-14 h-14 rounded-xl flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${item.logoBg}`}
                 >
                   <img
                     src={item.logo}
                     alt={`${item.organization} logo`}
                     loading="lazy"
-                    className="w-full h-full object-contain"
+                    className={item.imgClass}
                   />
                 </div>
-                <span className="text-xs sm:text-sm font-bold text-gray-200 leading-snug">
+                <span className="text-sm font-bold text-gray-100 leading-snug">
                   {item.organization}
                 </span>
               </div>

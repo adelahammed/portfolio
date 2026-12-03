@@ -5,18 +5,15 @@ import {
   HiExternalLink,
   HiOutlineGlobeAlt,
 } from "react-icons/hi";
-import { SiUpwork, SiFiverr } from "react-icons/si";
-import wickedwebLogo from "../assets/logos/wickedweb.png";
-import shikhbeLogo from "../assets/logos/shikhbeshobai.png";
-import myaliceLogo from "../assets/logos/myalice.png";
-import wealcoderLogo from "../assets/logos/wealcoder.webp";
+import { SiUpwork } from "react-icons/si";
 
 const workExperiences = [
   {
     role: "Web Developer (Remote)",
     company: "Wickedweb",
-    logo: wickedwebLogo,
-    logoBg: "bg-white",
+    logo: "/Wicked-web-logo.png",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     period: "Mar 2025 – Jul 2026",
     type: "Remote",
     responsibilities: [
@@ -31,8 +28,9 @@ const workExperiences = [
   {
     role: "Webflow Instructor",
     company: "Shikhbe Shobai",
-    logo: shikhbeLogo,
-    logoBg: "bg-white",
+    logo: "/shikhbe-shobai.png",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     period: "Jul 2024 – May 2025",
     type: "Instructor",
     responsibilities: [
@@ -43,8 +41,9 @@ const workExperiences = [
   {
     role: "Web Developer (Remote)",
     company: "MyAlice",
-    logo: myaliceLogo,
-    logoBg: "bg-[#043927]",
+    logo: "/Myalice.png",
+    logoBg: "bg-white p-1.5",
+    imgClass: "w-full h-full object-contain",
     period: "Feb 2023 – May 2023",
     type: "Remote",
     responsibilities: ["Maintain and update company website."],
@@ -53,8 +52,9 @@ const workExperiences = [
   {
     role: "Webflow Developer (On-site)",
     company: "WealCoder",
-    logo: wealcoderLogo,
-    logoBg: "bg-white",
+    logo: "/wealcoder.jpeg",
+    logoBg: "bg-white p-1",
+    imgClass: "w-full h-full object-contain",
     period: "Feb 2022 – Jan 2023",
     type: "On-site",
     responsibilities: [
@@ -69,25 +69,27 @@ const marketplaceExperiences = [
     role: "Full-Stack Developer",
     marketplace: "Upwork",
     icon: SiUpwork,
+    logoImg: null,
     accentColor: "#14a800",
     badgeClass: "bg-[#14a800]/15 text-[#14a800] border-[#14a800]/30",
     period: "2017 – Present",
     metrics: "40+ jobs completed • 100% Job Success",
     url: "https://www.upwork.com/freelancers/~017a87567afb6e8f42",
-    urlLabel: "upwork.com/freelancers/~017a87567afb6e8f42",
+    buttonLabel: "View Upwork Profile",
     summary:
       "Delivering end-to-end full-stack web applications, responsive Webflow builds, and custom WordPress solutions for international clients with a 100% Job Success score.",
   },
   {
     role: "Full-Stack Developer",
     marketplace: "Fiverr",
-    icon: SiFiverr,
+    icon: null,
+    logoImg: "/Fiverr.jpeg",
     accentColor: "#1dbf73",
     badgeClass: "bg-[#1dbf73]/15 text-[#1dbf73] border-[#1dbf73]/30",
     period: "2020 – Present",
     metrics: "150+ Orders completed • 4.9 Rating",
     url: "https://www.fiverr.com/adel_250",
-    urlLabel: "fiverr.com/adel_250",
+    buttonLabel: "View Fiverr Profile",
     summary:
       "Completed 150+ client orders across React, Webflow, and WordPress development, maintaining a 4.9-star average rating and repeat international clientele.",
   },
@@ -147,7 +149,7 @@ const Experience = () => {
               <div>
                 {/* Header Row */}
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
-                  <div className="space-y-1.5">
+                  <div className="space-y-2">
                     <div className="flex items-center gap-2.5 flex-wrap">
                       <span className="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#008efb]/10 text-[#008efb] border border-[#008efb]/30">
                         {exp.type}
@@ -163,18 +165,18 @@ const Experience = () => {
                     </h4>
 
                     {/* Company Logo Thumbnail Before Company Name */}
-                    <div className="flex items-center gap-2.5 pt-1">
+                    <div className="flex items-center gap-3.5 pt-1">
                       <div
-                        className={`w-9 h-9 rounded-lg p-1 flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${exp.logoBg}`}
+                        className={`w-14 h-14 rounded-xl flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${exp.logoBg}`}
                       >
                         <img
                           src={exp.logo}
                           alt={`${exp.company} logo`}
                           loading="lazy"
-                          className="w-full h-full object-contain"
+                          className={exp.imgClass}
                         />
                       </div>
-                      <span className="text-sm sm:text-base font-bold text-gray-200">
+                      <span className="text-base sm:text-lg font-bold text-gray-100">
                         {exp.company}
                       </span>
                     </div>
@@ -258,14 +260,25 @@ const Experience = () => {
                   </h4>
 
                   {/* Marketplace Logo Thumbnail Before Marketplace Name */}
-                  <div className="flex items-center gap-3">
-                    <div
-                      className="w-10 h-10 rounded-xl flex items-center justify-center border border-gray-700/80 bg-[#101626] shrink-0 shadow-sm"
-                      style={{ color: mkt.accentColor }}
-                    >
-                      <LogoIcon className="text-2xl" />
-                    </div>
-                    <span className="text-base sm:text-lg font-extrabold text-white">
+                  <div className="flex items-center gap-3.5">
+                    {mkt.logoImg ? (
+                      <div className="w-14 h-14 rounded-xl overflow-hidden border border-gray-700/80 bg-white shrink-0 shadow-sm">
+                        <img
+                          src={mkt.logoImg}
+                          alt={`${mkt.marketplace} logo`}
+                          loading="lazy"
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    ) : (
+                      <div
+                        className="w-14 h-14 rounded-xl flex items-center justify-center border border-gray-700/80 bg-[#101626] shrink-0 shadow-sm"
+                        style={{ color: mkt.accentColor }}
+                      >
+                        <LogoIcon className="text-3xl" />
+                      </div>
+                    )}
+                    <span className="text-lg sm:text-xl font-extrabold text-white">
                       {mkt.marketplace}
                     </span>
                   </div>
@@ -275,16 +288,16 @@ const Experience = () => {
                   </p>
                 </div>
 
-                {/* Profile Link */}
+                {/* Profile Button */}
                 <div className="mt-5 pt-4 border-t border-gray-800/80">
                   <a
                     href={mkt.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#008efb] hover:text-[#b16cea] transition truncate max-w-full"
+                    className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#008efb] to-[#b16cea] hover:opacity-95 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-md shadow-[#008efb]/20 transition-all cursor-pointer"
                   >
-                    <span className="truncate">{mkt.urlLabel}</span>
-                    <HiExternalLink className="shrink-0" />
+                    <span>{mkt.buttonLabel}</span>
+                    <HiExternalLink className="text-base shrink-0" />
                   </a>
                 </div>
 

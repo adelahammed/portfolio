@@ -3,15 +3,14 @@ import {
   HiOutlineCalendar,
   HiOutlineBadgeCheck,
 } from "react-icons/hi";
-import jnuLogo from "../assets/logos/jnu.png";
 import nuLogo from "../assets/logos/nu.svg";
 
 const educationHistory = [
   {
     degree: "M.Sc. in Computer Science and Engineering (Professional)",
     university: "Jagannath University",
-    logo: jnuLogo,
-    logoBg: "bg-white",
+    logo: "/Jagannath university.jpg",
+    logoBg: "bg-white p-1",
     period: "2024 – 2025",
     status: "Passed",
   },
@@ -19,7 +18,7 @@ const educationHistory = [
     degree: "B.Sc. in Computer Science and Engineering",
     university: "National University",
     logo: nuLogo,
-    logoBg: "bg-white",
+    logoBg: "bg-white p-1.5",
     period: "2017 – 2020",
     status: "Passed",
   },
@@ -80,9 +79,9 @@ const Education = () => {
               </h3>
 
               {/* University Logo Thumbnail Before University Name */}
-              <div className="flex items-center gap-3 pt-1">
+              <div className="flex items-center gap-3.5 pt-1">
                 <div
-                  className={`w-11 h-11 rounded-xl p-1.5 flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${edu.logoBg}`}
+                  className={`w-14 h-14 sm:w-16 sm:h-16 rounded-xl flex items-center justify-center border border-gray-700/80 shadow-sm shrink-0 overflow-hidden ${edu.logoBg}`}
                 >
                   <img
                     src={edu.logo}
@@ -91,7 +90,7 @@ const Education = () => {
                     className="w-full h-full object-contain"
                   />
                 </div>
-                <span className="text-sm sm:text-base font-bold text-gray-200">
+                <span className="text-base sm:text-lg font-bold text-gray-100">
                   {edu.university}
                 </span>
               </div>
