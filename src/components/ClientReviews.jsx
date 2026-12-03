@@ -121,7 +121,8 @@ const ClientReviews = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-gray-400">
-          Trusted by founders, agencies, and businesses worldwide with consistent 5-star feedback and long-term partnerships.
+          Trusted by founders, agencies, and businesses worldwide with
+          consistent 5-star feedback and long-term partnerships.
         </p>
       </div>
 
@@ -169,7 +170,8 @@ const ClientReviews = () => {
                   </span>
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-400 mt-0.5">
-                  Verified feedback from global clients across North America, Europe, Asia, and Africa.
+                  Verified feedback from global clients across North America,
+                  Europe, Asia, and Africa.
                 </p>
               </div>
 
@@ -184,10 +186,12 @@ const ClientReviews = () => {
             </div>
 
             {/* Scrollable Modal Body */}
-            <div className="flex-1 min-h-0 overflow-y-auto p-6 sm:p-8">
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+            <div className="flex-1 min-h-0 overflow-y-auto p-6sm:p-8">
+              <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
                 {reviewsData.map((review) => (
-                  <ReviewCard key={review.id} review={review} />
+                  <div key={review.id} className="mb-4 break-inside-avoid">
+                    <ReviewCard review={review} />
+                  </div>
                 ))}
               </div>
             </div>
