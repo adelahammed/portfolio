@@ -87,7 +87,7 @@ const marketplaceExperiences = [
     accentColor: "#1dbf73",
     badgeClass: "bg-[#1dbf73]/15 text-[#1dbf73] border-[#1dbf73]/30",
     period: "2020 – Present",
-    metrics: "150+ Orders completed • 4.9 Rating",
+    metrics: "Level 2 Seller • 4.9 Rating • 150+ Orders completed",
     url: "https://www.fiverr.com/adel_250",
     buttonLabel: "View Fiverr Profile",
     summary:
@@ -120,7 +120,8 @@ const Experience = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-gray-400">
-          Four+ years of agency engineering, Webflow instruction, and global freelance marketplace delivery.
+          Four+ years of agency engineering, Webflow instruction, and global
+          freelance marketplace delivery.
         </p>
       </div>
 
@@ -135,7 +136,8 @@ const Experience = () => {
               Work Experience
             </h3>
             <p className="text-xs sm:text-sm text-gray-400">
-              Full-time, remote, and instructional roles across agencies &amp; tech teams
+              Full-time, remote, and instructional roles across agencies &amp;
+              tech teams
             </p>
           </div>
         </div>
